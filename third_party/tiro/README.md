@@ -2,7 +2,7 @@
 
 Cursor plugin that connects agents to [Tiro](https://tiro.ooo) through Tiro's hosted [Model Context Protocol](https://modelcontextprotocol.io/) server.
 
-Compare decisions across Korean, Japanese and English meetings in Tiro. Trace each change to its source, identify who owns the next step and draft a follow-up in the customer’s language.
+Search Tiro meeting notes, transcripts, summaries, and team wikis across 15 languages. Compare decisions across multilingual meetings, find action owners, and draft follow-ups in the customer's language.
 
 ## Install
 

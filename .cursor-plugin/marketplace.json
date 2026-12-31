@@ -2651,7 +2651,7 @@
     {
       "name": "tiro",
       "source": "third_party/tiro",
-      "description": "Compare decisions across Korean, Japanese and English meetings in Tiro. Trace each change to its source, identify who owns the next step and draft a follow-up in the customer’s language."
+      "description": "Search Tiro meeting notes, transcripts, summaries, and team wikis across 15 languages. Compare decisions across multilingual meetings, find action owners, and draft follow-ups in the customer's language."
     },
     {
       "name": "lido-edu",
